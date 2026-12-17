@@ -4,10 +4,10 @@
 
 int main(void)
 {
-    int month[MAX];                 /* month number 1-12 */
-    float units[MAX];               /* units (kWh) used */
-    float bill[MAX];                /* bill amount in Rs. */
-    int count = 0;                  /* records stored so far */
+    int month[MAX];                  /* month number 1-12 */
+    float units[MAX];                /* units (kWh) used */
+    float bill[MAX];                 /* bill amount in Rs. */
+    int count = 0;                   /* records stored so far */
     int choice, i, m, found;
     float u, amount, totalUnits;
 
@@ -17,10 +17,10 @@ int main(void)
         printf("\n====================================\n");
         printf("   HOUSEHOLD ENERGY ANALYZER\n");
         printf("====================================\n");
-        printf("  1. Add month\n");
-        printf("  2. View all months\n");
-        printf("  3. Search by month number\n");
-        printf("  4. Exit\n");
+        printf(" 1. Add month\n");
+        printf(" 2. View all months\n");
+        printf(" 3. Search by month number\n");
+        printf(" 4. Exit\n");
         printf("------------------------------------\n");
         printf("Enter your choice: ");
         if (scanf("%d", &choice) != 1)
